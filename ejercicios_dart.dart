@@ -2,10 +2,10 @@
 
 void main() {
   // 1. Variables y tipos de datos
-  String nombre = 'Estudiante';
-  int edad = 20;
+  String nombre = 'Michael Joao Peralta Loy';
+  int edad = 23;
   final String materia = 'Programación Móvil';
-  String? correoOpcional; // Ejemplo de Null Safety
+  String? correoOpcional = '0950350017@aitec.edu.ec'; // Ejemplo de Null Safety
 
   print('Hola, soy $nombre, tengo $edad años y curso $materia.');
   print('Correo: ${correoOpcional ?? "No registrado"}');
